@@ -24,11 +24,11 @@
   // ------------------------------------------------------------ Textes
   const T = {
     en: {
-      "nav.game": "The game", "nav.videos": "Videos", "nav.board": "Leaderboard", "nav.faq": "FAQ", "nav.press": "Press",
+      "nav.game": "The game", "nav.videos": "Screenshots", "nav.board": "Leaderboard", "nav.faq": "FAQ", "nav.press": "Press",
       "hero.eyebrow": "Idle business empire",
       "hero.lead": "From a potato stand to space. Build a skyscraper empire one floor at a time, and actually run the company.",
       "store.ios.small": "Download on the", "store.android.small": "Get it on",
-      "hero.soon": "Worldwide release on January 12, 2027", "hero.sound": "Sound on or off",
+      "hero.soon": "Worldwide release on January 12, 2027",
       "facts.biz": "businesses", "facts.act": "activities", "facts.ev": "events", "facts.free.b": "Free", "facts.free": "to play",
       "feat.title": "More than one button", "feat.lead": "Idle progress, real management. Every gain has a cost.",
       "f1.t": "Build a skyscraper empire",
@@ -60,19 +60,19 @@
       "q4": "Which devices are supported?", "a4": "iPhone with iOS 15 or later, and recent Android phones. The game is in English and French.",
       "q5": "How do I appear in the leaderboard?", "a5": "Complete the Worldwide Project, then accept to publish your result. Your empire gets a random name: no account, no personal data.",
       "q6": "I found a bug or have an idea.", "a6": "Write to us, every message is read:",
-      "pr.title": "Press kit", "pr.p": "Fact sheet in English and French, app icon, banner, 14 screenshots and the teaser. Free to use to cover the game.",
+      "pr.title": "Press kit", "pr.p": "Fact sheet in English and French, app icon, banner and 14 full-screen screenshots. Free to use to cover the game.",
       "pr.dev": "Developer", "pr.plat": "Platforms", "pr.date": "Release", "pr.dateval": "January 12, 2027", "pr.contact": "Contact",
-      "pr.btn": "Download the press kit (12 MB)",
+      "pr.btn": "Download the press kit (6 MB)",
       "ft.privacy": "Privacy policy", "ft.contact": "Contact",
-      "ft.credits": "Teaser music: “Butterfly” by <a href=\"https://freemusicarchive.org/music/audiorezout\" rel=\"noopener\">Audiorezout</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener\">CC BY-SA 4.0</a>, edited excerpt. Fonts: Cinzel, Fredoka, Nunito (SIL OFL). App Store is a trademark of Apple Inc. Google Play is a trademark of Google LLC.",
+      "ft.credits": "Fonts: Cinzel, Fredoka, Nunito (SIL OFL). App Store is a trademark of Apple Inc. Google Play is a trademark of Google LLC.",
       "meta.title": "Worldwide Tycoon — Idle business empire",
     },
     fr: {
-      "nav.game": "Le jeu", "nav.videos": "Vidéos", "nav.board": "Palmarès", "nav.faq": "FAQ", "nav.press": "Presse",
+      "nav.game": "Le jeu", "nav.videos": "Captures", "nav.board": "Palmarès", "nav.faq": "FAQ", "nav.press": "Presse",
       "hero.eyebrow": "Empire de gestion idle",
       "hero.lead": "Du stand de pommes de terre à la conquête spatiale. Bâtis un gratte-ciel étage par étage, et gère vraiment ton entreprise.",
       "store.ios.small": "Télécharger dans l'", "store.android.small": "Disponible sur",
-      "hero.soon": "Sortie mondiale le 12 janvier 2027", "hero.sound": "Activer ou couper le son",
+      "hero.soon": "Sortie mondiale le 12 janvier 2027",
       "facts.biz": "business", "facts.act": "activités", "facts.ev": "événements", "facts.free.b": "Gratuit", "facts.free": "pour jouer",
       "feat.title": "Plus qu'un bouton", "feat.lead": "Progression idle, vraie gestion. Chaque gain a un coût.",
       "f1.t": "Bâtis un empire en gratte-ciel",
@@ -104,11 +104,11 @@
       "q4": "Sur quels appareils ?", "a4": "iPhone sous iOS 15 ou plus récent, et téléphones Android récents. Le jeu est en français et en anglais.",
       "q5": "Comment apparaître au palmarès ?", "a5": "Achève le Projet Worldwide, puis accepte de publier ton résultat. Ton empire reçoit un nom aléatoire : ni compte, ni donnée personnelle.",
       "q6": "J'ai trouvé un bug ou j'ai une idée.", "a6": "Écris-nous, chaque message est lu :",
-      "pr.title": "Dossier de presse", "pr.p": "Fiche en français et en anglais, icône, bannière, 14 captures et la bande-annonce. Libres d'utilisation pour parler du jeu.",
+      "pr.title": "Dossier de presse", "pr.p": "Fiche en français et en anglais, icône, bannière et 14 captures plein écran. Libres d'utilisation pour parler du jeu.",
       "pr.dev": "Développeur", "pr.plat": "Plateformes", "pr.date": "Sortie", "pr.dateval": "12 janvier 2027", "pr.contact": "Contact",
-      "pr.btn": "Télécharger le dossier (12 Mo)",
+      "pr.btn": "Télécharger le dossier (6 Mo)",
       "ft.privacy": "Politique de confidentialité", "ft.contact": "Contact",
-      "ft.credits": "Musique de la bande-annonce : « Butterfly » par <a href=\"https://freemusicarchive.org/music/audiorezout\" rel=\"noopener\">Audiorezout</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener\">CC BY-SA 4.0</a>, extrait monté. Polices : Cinzel, Fredoka, Nunito (SIL OFL). App Store est une marque d'Apple Inc. Google Play est une marque de Google LLC.",
+      "ft.credits": "Polices : Cinzel, Fredoka, Nunito (SIL OFL). App Store est une marque d'Apple Inc. Google Play est une marque de Google LLC.",
       "meta.title": "Worldwide Tycoon — Empire de gestion idle",
     },
   };
@@ -287,22 +287,13 @@
   const lbo = new IntersectionObserver(es => { if (es[0].isIntersecting) { loadBoard(); lbo.disconnect(); } }, { rootMargin: "400px" });
   lbo.observe(document.getElementById("leaderboard"));
 
-  // Clips : chargés et joués seulement quand ils sont visibles
-  const vo = new IntersectionObserver(es => es.forEach(e => {
-    const v = e.target;
-    if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; if (!reduce) v.play().catch(() => {}); }
-    else v.pause();
-  }), { threshold: .35 });
-  document.querySelectorAll(".clip video").forEach(v => vo.observe(v));
-
-  // Bande-annonce : son à la demande
-  const teaser = document.getElementById("teaser"), snd = document.getElementById("sound");
-  if (reduce) { teaser.removeAttribute("autoplay"); teaser.pause(); }
-  snd.addEventListener("click", () => {
-    teaser.muted = !teaser.muted;
-    if (!teaser.muted) { teaser.currentTime = 0; teaser.play().catch(() => {}); }
-    snd.classList.toggle("playing", !teaser.muted);
-  });
+  // Diaporama du téléphone : captures plein écran, en fondu, sans zoom
+  const slides = [...document.querySelectorAll("#slides img")];
+  let si = 0; slides[0].classList.add("on");
+  if (!reduce) setInterval(() => {
+    if (document.hidden) return;
+    slides[si].classList.remove("on"); si = (si + 1) % slides.length; slides[si].classList.add("on");
+  }, 3600);
 
   // Téléphone qui suit légèrement la souris
   const phone = document.querySelector(".tilt");
