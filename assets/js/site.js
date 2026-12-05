@@ -6,7 +6,7 @@
   const CONTACT = "skyscraper.gamedev@protonmail.com";
   const RELEASE = new Date("2027-01-12T00:00:00Z");   // le bandeau « bientôt » disparaît à cette date
   // Inscription aux nouveautés : lien d'un formulaire (Google Forms, Buttondown…). Vide = courriel pré-rempli.
-  const NEWSLETTER_URL = "";
+  const NEWSLETTER_URL = "https://docs.google.com/forms/d/e/1FAIpQLSckUBjEc4jALuap_vVqhuDTrVwOCW_nhnIQtscuE2ZhnAwkyw/viewform";
   const FIRESTORE = "https://firestore.googleapis.com/v1/projects/worldwide-tycoon/databases/(default)/documents:runQuery";
   const TOP = 10;
 
