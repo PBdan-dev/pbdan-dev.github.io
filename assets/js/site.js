@@ -126,7 +126,7 @@
     document.querySelectorAll("[data-i18n-html]").forEach(el => { const k = el.dataset.i18nHtml; if (t[k]) el.innerHTML = t[k]; });
     document.querySelectorAll("[data-i18n-aria]").forEach(el => { const k = el.dataset.i18nAria; if (t[k]) el.setAttribute("aria-label", t[k]); });
     document.querySelectorAll("img[data-shot]").forEach(img => {
-      img.src = `assets/img/shots/${lang}/${img.dataset.shot}.webp`;
+      img.src = `assets/img/shots/${lang}/${img.dataset.shot}.webp?v=3`;
     });
     document.getElementById("lang").textContent = lang === "fr" ? "EN" : "FR";
     renderChangelog(); renderTabs(); renderBoard(); setNewsletter();
