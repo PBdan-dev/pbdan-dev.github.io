@@ -33,7 +33,7 @@ body::before {
 #stars { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
 a { color: var(--gold-2); text-decoration: none; }
 a:hover { color: #fff; }
-img, video { display: block; max-width: 100%; }
+img, video { display: block; max-width: 100%; height: auto; }
 
 h1, h2, h3 { font-family: "Cinzel", Georgia, serif; font-weight: 700; letter-spacing: .02em; margin: 0; }
 h2 { font-size: clamp(30px, 4.2vw, 48px); text-align: center; }
@@ -243,7 +243,7 @@ details p { margin: 0 0 22px; color: var(--muted); animation: open .45s var(--ea
 .hero .reveal:nth-child(6) { transition-delay: .5s; }
 
 /* ---------- responsive ---------- */
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .links { display: none; }
   .lang { margin-left: auto; }
   section { padding: 80px 6vw; }
